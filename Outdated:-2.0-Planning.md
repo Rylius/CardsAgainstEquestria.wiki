@@ -1,3 +1,6 @@
+# Ignore all of this
+Rewriting isn't feasible due to severe lack of time. I'll be rewriting individual portions of the site.
+
 # General
 * Single Page App - framework? React/Aurelia?
 
